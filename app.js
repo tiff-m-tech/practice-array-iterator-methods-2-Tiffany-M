@@ -75,14 +75,15 @@ console.log(above90, above50)
 // 4. Log the results.
 // 5. Add comments to your code that show the expected output as it would be
 // formatted in the console.
-let budget = 200
-let prices = [30, 50, 25, 10]
-let reducedPrice = prices.reduce((total, num) => {
-    return total + num
-}, 0)
-if (reducedPrice > 0) {
-    console.log("Within my budget!")
+let budget = 200;
+let prices = [30, 50, 25, 10];
+let totalPrice = prices.reduce((total, num) => {
+  return total + num;
+}, 0);
+
+if (totalPrice <= budget) {
+  console.log("Within my budget!");
 } else {
-    console.log("Not within my budget!")
+  console.log("Not within my budget!");
 }
 // Answer Within my budget!
